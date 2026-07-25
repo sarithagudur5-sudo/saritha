@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.title{
+background-color: #1d1818;
+height: 80px;
+color: wheat;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.lovestory-container,.wdding-container,.kevin-container,.gifts-container{
+     width: 100%;
+     height: 100%;
+     background-color:white;
+
+}
+nav{
+
+   height:9vh;
+   width: 100%;
+   background-color: gainsboro;
+   display: flex;
+
+}
+.nav-logo{
+height: 100%;
+width: 40%;
+background-color: #ea5b5b;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.nav-link{
+height: 100%;
+width: 60%;
+background-color: #070707;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+
+
+}
+.nav-link a{
+    color: #f3f1f1;
+    text-decoration: none;
+    font-size: x-large;
+    font-weight: 500;
+
+}
+.nav-link a:hover{
+    color: #dd42d0;
+    font-style: italic;
+    transition: is ease-in-out;
+}
+
+
+.hero{
+    height:30vh;
+   width: 100%;
+   background-color: rgb(216, 133, 133);
+   display: flex;
+
+}
+.hero-info{
+    height: 100%;
+    width: 40%;
+    background-color: #89f6be;
+
+
+}
+.hero-img{
+height: 100%;
+    width: 60%;
+    background-color: #dd42d0;
+
+
+}
+
+.lovestory{
+    height:100vh;
+   width: 100%;
+   background-color: rgb(211, 213, 130);
+   display: flex;
+   flex-direction: column;
+}
+.lovestory-container {
+
+
+}
+
+
+.wedding{
+    height:50vh;
+   width: 100%;
+   background-color: rgb(236, 99, 209);
+}
+.wdding-container{
+
+
+}
+
+.kevin{
+    height:60vh;
+   width: 100%;
+   background-color: rgb(197, 234, 200);
+   display: flex;
+   flex-direction: column;
+
+}
+.kevin-container{
+
+
+}
+
+.gifts{
+     height:70vh;
+   width: 100%;
+   background-color: rgb(233, 182, 74);
+   display: flex;
+   flex-direction: column;
+
+}
+.gifts-container{
+
+
+}
+footer{
+
+}

@@ -1,0 +1,25 @@
+.main{
+    display: flex;
+    justify-content: space-between;
+    border: 6px;
+    
+}
+a{
+    text-decoration:none;
+    color:black;
+    font-size:30px;
+    justify-content: center;
+
+}
+
+.hero{
+    display: flex;
+    justify-content:end;
+    align-items: center;
+     
+}
+.hero-image{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}

@@ -1,0 +1,140 @@
+{
+  "users": [
+    {
+      "name": "er4f",
+      "email": "sarithagudur5@gmail.com",
+      "number": "7890123456",
+      "password": "12345678",
+      "confirmpassword": "87654321",
+      "id": "coLx-4rF7ZM"
+    }
+  ],
+  "products":[
+  {
+    "id": 1,
+    "img_url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/630c5d84-b4fa-4ba8-aa92-c91cd134b9201604906586823-39-Banner-LogoMania.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 2,
+    "img_url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 3,
+    "img_url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/cd843509-16fe-4437-a814-90f3eea6bb4b1604906586922-41-Banner-AllOrganic.jpg",
+    "category": "kids"
+  },
+  {
+    "id": 4,
+    "img_url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+    "category": "kids"
+  },
+  {
+    "id": 5,
+    "img_url": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/bb420f64-fea8-4d66-87b7-03c7f7fb6e621604906587041-43-Banner-Uniquely-Myntra.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 6,
+    "img_url": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 7,
+    "img_url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/bb420f64-fea8-4d66-87b7-03c7f7fb6e621604906587041-43-Banner-Uniquely-Myntra.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 8,
+    "img_url": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 9,
+    "img_url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 10,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 11,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 12,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 13,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+    "category": "womens"
+  },
+  {
+    "id": 14,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 15,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/6916789c-0e4e-4e70-860b-7bed6af846681559216916445-women-category-cards_01_kurtas.jpg",
+    "category": "womens"
+  },
+  {
+    "id": 16,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+    "category": "womens"
+  },
+  {
+    "id": 17,
+    "img_url": "https://constant.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+    "category": "womens"
+  },
+  {
+    "id": 18,
+    "img_url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ab2f5b3-441a-430c-a605-2ac9d06007c01604906586315-28-Essentials-Dresses.jpg",
+    "category": "womens"
+  },
+  {
+    "id": 19,
+    "img_url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/efc4b19d-179f-4437-961c-839df50299a51604906586690-36-Essentials-Night_innerwear.jpg",
+    "category": "womens"
+  },
+  {
+    "id": 20,
+    "img_url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/0f9ec937-304a-433a-9433-5409c556831c1604906586152-24-IconicBrands-TommyHilfiger.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 21,
+    "img_url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/f79446fb-46b9-455a-a6c0-4ffe3f58dd071604906586106-23-IconicBrands-H_M.jpg",
+    "category": "mens"
+  },
+  {
+    "id": 22,
+    "img_url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ba882da-667c-4f6e-a27e-292d0ffe477a1604906586228-26-IconicBrands-MangoKids.jpg",
+    "category": "kids"
+  },
+  {
+    "id": 23,
+    "img_url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/37147834-2bc5-4cdb-8eb9-68bf0fd48ca01604906586191-25-IconicBrands-Chicco.jpg",
+    "category": "kids"
+  },
+  {
+    "id": 24,
+    "img_url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/f23d49ee-a598-4039-a6cd-33dab8a7e2011604906586056-22-IconicBrands-M_S.jpg",
+    "category": "womens"
+  },
+  {
+    "id": 25,
+    "img_url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ba882da-667c-4f6e-a27e-292d0ffe477a1604906586228-26-IconicBrands-MangoKids.jpg",
+    "category": "kids"
+  }
+],
+  "$schema": "./node_modules/json-server/schema.json"
+}
